@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.js text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+*.po text eol=lf
+Makefile text eol=lf
+root/usr/libexec/rpcd/poweroff text eol=lf

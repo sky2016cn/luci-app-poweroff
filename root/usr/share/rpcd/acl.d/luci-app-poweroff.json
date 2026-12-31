@@ -1,0 +1,10 @@
+{
+	"luci-app-poweroff": {
+		"description": "Grant access to system poweroff action",
+		"write": {
+			"ubus": {
+				"poweroff": [ "shutdown" ]
+			}
+		}
+	}
+}

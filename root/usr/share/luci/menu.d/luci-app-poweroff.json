@@ -1,0 +1,14 @@
+{
+	"admin/system/poweroff": {
+		"title": "PowerOff",
+		"order": 99,
+		"action": {
+			"type": "view",
+			"path": "system/poweroff"
+		},
+		"depends": {
+			"acl": [ "luci-app-poweroff" ],
+			"uci": { "system": true }
+		}
+	}
+}

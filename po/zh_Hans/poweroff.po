@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Project-Id-Version: luci-app-poweroff\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_Hans\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "PowerOff"
+msgstr "关机"
+
+msgid "Shut down your router"
+msgstr "关闭路由器电源"
+
+msgid "Perform PowerOff"
+msgstr "执行关机"
+
+msgid "Are you sure you want to shut down the router?"
+msgstr "确定要关闭路由器吗？"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Warning: There are unsaved changes that will get lost on shutting down!"
+msgstr "警告：存在未保存的更改，关机后将会丢失！"
+
+msgid "Router is shutting down..."
+msgstr "正在关机..."
+
+msgid "PowerOff failed: "
+msgstr "关机失败："

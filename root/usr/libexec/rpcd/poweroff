@@ -1,0 +1,29 @@
+#!/bin/sh
+
+case "$1" in
+	list)
+		echo '{"shutdown":{}}'
+		exit 0
+	;;
+	call)
+		case "$2" in
+			shutdown)
+				# Allow the RPC response to return before shutdown.
+				(
+					sleep 1
+					/sbin/poweroff
+				) </dev/null >/dev/null 2>&1 &
+
+				echo '{"result":0}'
+				exit 0
+			;;
+			*)
+				echo '{"result":1}'
+				exit 1
+			;;
+		esac
+	;;
+	*)
+		exit 1
+	;;
+esac
